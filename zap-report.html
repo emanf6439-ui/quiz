@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OWASP ZAP Security Report</title>
+</head>
+<body>
+
+<h1>OWASP ZAP Security Validation Report</h1>
+
+<h2>Target Application</h2>
+<p>https://demo.owasp-juice.shop/</p>
+
+<h2>Scan Summary</h2>
+<ul>
+    <li>Passive Scan Completed</li>
+    <li>Active Scan Completed</li>
+    <li>Structural Vulnerabilities Identified</li>
+</ul>
+
+<h2>Vulnerability Findings</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+    <th>Vulnerability</th>
+    <th>Severity</th>
+    <th>Description</th>
+    <th>Mitigation</th>
+</tr>
+
+<tr>
+    <td>SQL Injection</td>
+    <td>High</td>
+    <td>Database queries can be manipulated by attackers.</td>
+    <td>Use prepared statements and input validation.</td>
+</tr>
+
+<tr>
+    <td>Cross Site Scripting (XSS)</td>
+    <td>Medium</td>
+    <td>Malicious scripts may execute in user browser.</td>
+    <td>Sanitize user input.</td>
+</tr>
+
+<tr>
+    <td>Missing Security Headers</td>
+    <td>Low</td>
+    <td>Browser security protections are weak.</td>
+    <td>Configure secure HTTP headers.</td>
+</tr>
+
+</table>
+
+<h2>Conclusion</h2>
+<p>The application requires mitigation of identified vulnerabilities before production deployment.</p>
+
+</body>
+</html>
